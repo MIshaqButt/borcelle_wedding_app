@@ -1,4 +1,8 @@
-# Royal Wedding Card & Mobile Invitation Suite 💍✨
+# Royal Wedding Card & Mobile Invitation Suite
+
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-Mobile-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+[![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 
 **Muhammad Ishaq & Pimra Ahmad**  
 20th – 22nd November 2026
@@ -26,7 +30,7 @@ A modern, animated wedding invitation application suite built with **Flutter** (
 ## ⚙️ The Single File to Change Everything
 
 You only need to edit **one single file**:  
-👉 **[`wedding_app/lib/config/wedding_config.dart`](file:///Users/apple/MY%20OWN/WeddingCard/wedding_app/lib/config/wedding_config.dart)**
+👉 [`wedding_app/lib/config/wedding_config.dart`](wedding_app/lib/config/wedding_config.dart)
 
 Inside this file, you can modify:
 1. **WhatsApp Number**: `whatsappNumber` (e.g. `'923001234567'`). All Duas and RSVP confirmations from guests are formatted and delivered directly into your WhatsApp!
@@ -98,3 +102,9 @@ To run on a specific platform:
 ## 🛠️ Tech Stack
 - **Mobile Frontend:** Flutter 3.x, Google Fonts (Cinzel, Playfair Display, Montserrat), `url_launcher`, `intl`, `http`.
 - **Backend:** Node.js, Express, CORS.
+
+---
+
+## Author
+**M Ishaq Butt** — Senior Mobile Application Engineer (Flutter)  
+[Portfolio](https://mishaqbutt-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mishaqbutt) · [GitHub](https://github.com/MIshaqButt)
